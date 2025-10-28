@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events In Javascript</title>
+</head>
+  
+<body>
+    <div class="container">
+        <div class="box">My name is bhagyesh and I am Software Developer</div>
+    </div>
+    <button id="btn">Change Content</button>
+    <script>
+        let button = document.getElementById("btn")
+
+        button.addEventListener("click", () => {
+            document.querySelector(".box").innerHTML = "<b> my name is namita </b>"
+        })
+        button.addEventListener("dblclick", () => {
+            alert("  Heyyyy , This is double click")
+        })
+        button.addEventListener("contextmenu", () => {
+            alert
+        })
+
+        setInterval(() => {
+            
+        }, interval);
+    </script>
+</body>
+
+</html>

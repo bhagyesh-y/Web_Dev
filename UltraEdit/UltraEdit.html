@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UltraEdit</title>
+    <script src="https://kit.fontawesome.com/c99f0136d1.js" crossorigin="anonymous"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+        }
+
+        span img {
+            margin-top: 15px;
+            margin-left: 65px;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: space-around;
+        }
+
+        div ul {
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+        }
+
+        div ul li {
+            cursor: pointer;
+            list-style-type: none;
+        }
+
+        .portion {
+            /* max-width: 80vw;
+            margin: auto; */
+            display: grid;
+            padding: 120px 200px;
+            /* grid-template-columns:                   repeat(3, 1fr); */
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 50px;
+        }
+
+        .card {
+            height: 160px;
+            width: 330px;
+            background-color: #f9f9f9;
+            text-align: center;
+            padding-top: 16px;
+        }
+        .card:hover{
+             box-shadow:20px;
+        }
+
+        .button {
+            gap: 20px;
+        }
+
+        .button a {
+            text-decoration: none;
+            font-size: 13px;
+            color: #ffffff;
+            padding: 15px;
+        }
+
+        .button button {
+            height: 40px;
+            background-color: #09a6bd;
+            margin: 0 10px;
+            border: none;
+            border-radius: 7px;
+        }
+
+        .button button:nth-child(2) {
+            background-color: #f90;
+        }
+
+        @media screen and (max-width:1100px){
+            .portion{
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media screen and (max-width:938px) {
+            .portion {
+                grid-template-columns: 1fr;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <!-- flexbox starts  -->
+    <nav>
+        <div class="menu">
+            <img src="https://www.ultraedit.com/wp-content/uploads/2023/01/UE-Logo-1.webp" alt="">
+            <ul>
+                <li>Products <i class="fa-solid fa-angle-down"></i></li>
+
+                <li>Pricing <i class="fa-solid fa-angle-down"></i></li>
+
+                <li>Resources <i class="fa-solid fa-angle-down"></i></li>
+                <li>about Us <i class="fa-solid fa-angle-down"></i></li>
+                <li><i class="fa-solid fa-language"></i></li>
+            </ul>
+        </div>
+
+    </nav>
+    <!-- flexbox ends -->
+    <!-- Grid starts -->
+    <div class="portion">
+
+        <div class="card">
+            <h2>English</h2>
+            <p>English</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+
+        </div>
+        <div class="card">
+            <h2>Deustch</h2>
+            <p>German</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Italiano</h2>
+            <p>Italian</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Español
+            </h2>
+            <p>Spanish</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>français</h2>
+            <p>French</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>Português brasileiro</h2>
+            <p>Brazilian Portuguese </p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>日本</h2>
+            <p>Japanese</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+
+
+
+        <div class="card">
+            <h2>한국어</h2>
+            <p>Korean</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href=""> Download 64 Bit</a></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>中国</h2>
+            <p>Chinese</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href=""> Download 64 Bit</a></button>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>中國</h2>
+            <p>Traditional Chinese</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+        <div class="card">
+            <h2>中國</h2>
+            <p>Hindi</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+        <div class="card">
+            <h2>मराठी </h2>
+            <p>Marathi</p>
+            <div class="button">
+                <button> <a href="ue_english.exe"> Download 32 Bit</a></button>
+                <button> <a href="ue_english.exe"> Download 64 Bit</a></button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

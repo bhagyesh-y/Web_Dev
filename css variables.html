@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>css variables</title>
+    <style>
+        :root{
+            --color:rgba(232, 29, 171, 0.725);
+            --pri:pink;
+            --seccolor:navy;
+            --defpad:40px;
+            --defop: 0.3;
+
+        }
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        ul li{
+            list-style-type: none;
+            padding: var(--defpad);
+            opacity: var(--defop);
+        }
+        ul li:first-child{
+            --color:rgba(235, 42, 8, 0.955);
+            background-color: var(--color);
+        }
+        ul{
+            display: flex;
+        }
+        .you{
+            background-color: var(--seccolor);
+            color: white;
+        }
+        .me p{
+            /* background-color: var(--seccolor); */
+            background-color: var(--pri);
+            color: white;
+        }
+        p{
+            margin: 10px;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="you">
+        <ul>
+            <li> home </li>
+            <li> contact </li>
+            <li> Help </li>
+            <li> We </li>
+        </ul>
+    </div>
+    <div class="me">
+        <p>
+            Lorem ipsum dolor sit, amet consectetur adipisicing elit. Animi ad autem recusandae sapiente culpa, at a
+            enim fuga quos sed provident, possimus sunt quasi sit neque nulla perspiciatis atque illum harum aut quis
+            nihil deleniti. Laboriosam porro delectus expedita iste saepe, eveniet dolore aut neque.
+        </p>
+    </div>
+</body>
+
+</html>

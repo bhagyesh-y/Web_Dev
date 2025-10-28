@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inserting and removing elements in js </title>
+</head>
+
+<body>
+    <div class="container">
+        <div class="box"> hey, my name is Bhagyesh</div>
+        <div class="box"> hey, my name is Tejal</div>
+        <div class="box"> hey, my name is Komal</div>
+        <div class="box" id="hidden" style="display: flexbox;" data-createdby="Bhagyesh"> hey, my name is Bhagyesh</div>
+
+    </div>
+    <script>
+        console.log(document.querySelector(".box").innerHTML)
+        console.log(document.querySelector(".container").innerHTML)
+        console.log(document.querySelector(".container").innerText)
+        console.log(document.querySelector(".box").innerText)
+        //   if we want to know whats inside in an element , then we will use above method 
+        console.log(document.querySelector(".container").outerHTML)
+        // above method prints inner html and element itself 
+        console.log(document.querySelector(".container").tagName)
+        console.log(document.querySelector(".container").nodeName)
+        // Method below is used to change inner html or text in html 
+        document.querySelector(".box").innerHTML = "I am not Bhagyesh"
+        document.querySelector("#hidden").innerText = "I am not Bhagyesh"
+
+        console.log(document.querySelector("#hidden").hasAttribute("style"))
+        // just to check, it has attributes or not , value will be true or false 
+        console.log(document.querySelector("#hidden").getAttribute("style"))
+        // used to get attribute 
+        console.log(document.querySelector("#hidden").setAttribute("style", "display:inline;"))
+        // used to change and set attributes 
+        console.log(document.querySelector("#hidden").attributes)
+        // used to print all attributes the element has 
+        console.log(document.querySelector("#hidden").removeAttribute("style"))
+
+        console.log(document.querySelector("#hidden").dataset)
+
+        // let div = document.createElement("div")
+        // div.innerHTML = "I have been inserted by <b> by bhagyesh </b>"
+        // div.setAttribute("class", "created")
+        //  document.querySelector(".container").append(div)
+        //  append add the div at the end 
+        //  document.querySelector(".container").prepend(div)
+        //  prepend add the div at start 
+        //  document.querySelector(".container").after(div)
+        //  document.querySelector(".container").before(div)
+        // document.querySelector(".container").replaceWith(div)
+        let cont = document.querySelector(".container")
+        // cont.insertAdjacentHTML("afterend", "<b> hi , I am under the water , please help me </b>")
+        // cont.insertAdjacentHTML("afterbegin", "<b> hi , I am under the water , please help me </b>")
+        //cont.insertAdjacentHTML("beforebegin", "<b> hi , I am under the water , please help me </b>")
+        // cont.insertAdjacentHTML("beforeend", "<b> hi , I am under the water , please help me </b>")
+        cont.insertAdjacentText("afterbegin", " hi , My name is bhagyesh and i am 23 years old ")
+        //    Note = using these function we can insert HTML , text , Element 
+
+        document.querySelector(".box").remove()
+        // used to remove node from the dom.
+        
+    </script>
+</body>
+
+</html>

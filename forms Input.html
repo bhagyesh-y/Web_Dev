@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <meta description="Form" content="">
+    <title>Forms and Input tags</title>
+    <style>
+        form {
+            display: grid;
+            grid-gap: 10px;
+            justify-content: center;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form action="post">
+        <h1>Application form </h1>
+        <label for="name"> Name</label>
+        <div>
+            <input type="text" name="myName" id="name">
+        </div>
+        <label for="role"> Student Name</label>
+        <div>
+            <input type="text" name="myRole" id="role">
+        </div>
+
+        <label for="email"> Email</label>
+        <div>
+            <input type="email" name="myEmail" id="email">
+        </div>
+        <label for="date"> Date of Birth</label>
+        <div>
+            <input type="date" name="myDate" id="date">
+        </div>
+        <label for="Salary">Class</label>
+        <div>
+            <input type="number" name="mySalary" id="Salary">
+        </div>
+        <label for="eligibility">Are you eligible?</label>
+        <div>
+            <input type="checkbox" name="myEligibilty" checked id="eligibility">
+        </div>
+
+        <div>
+            Male <input type="radio" name="myGender"> feMale <input type="radio" name="myGender">
+            other <input type="radio" name="myGender">
+        </div>
+        <label for="textarea">write about yourself</label>
+        <div>
+            <textarea name="myText" cols="40" rows="10"></textarea id="textarea">
+        </div>
+        <div>
+            <label for="car">Car</label>
+            <select name="myCar" id="car">
+                <option value="XUV700">XUV700</option>
+                <option value="Scorpio">Scorpio</option>
+                <option value="Innova">Innova</option>
+            </select>
+        </div>
+        <div>
+            <input type="submit" value="Submit Now">
+            <input type="reset" value="reset Now">
+        </div>
+    </form>
+</body>
+
+</html>

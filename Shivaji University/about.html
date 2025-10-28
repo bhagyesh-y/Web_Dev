@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="https://kit.fontawesome.com/c99f0136d1.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+    <section class="subheader">
+        <nav>
+            <a href="index.html"> <img src="uni_logo.png" alt=""></a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa-solid fa-circle-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="course.html">Courses</a></li>
+                    <li><a href="Blogs.html">Blogs</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <i class="fa-solid fa-bars fa-2xl" onclick="showMenu()"></i>
+        </nav>
+        <h1>About Us</h1>
+
+    </section>
+    <!-- about us  -->
+    <section class="about-us">
+        <div class="row">
+            <div class="col">
+                <h1> We are the largest university</h1>
+                <p>A place where education has priority instead of money. Attend our tests and get chance of admission
+                    in our university for minimum fees</p>
+                <a href="" class="hero-btn">Explore Now</a>
+            </div>
+            <div class="col">
+                <img src="download.jpg" alt="">
+            </div>
+        </div>
+    </section>
+
+    <!-- footer  -->
+    <section class="footer">
+        <h4>About Us</h4>
+        <p> &nbsp;&nbsp;&nbsp; Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Neque sequi ipsa
+            reprehenderit ex ipsam
+            accusamus voluptatem non obcaecati quis aspernatur!</p>
+
+        <div class="logos">
+
+        </div>
+    </section>
+
+    <!-- javascript  starts -->
+    <script>
+
+        var navlinks = document.getElementById("navlinks");
+        function showMenu() {
+            navlinks.style.right = "0"
+        }
+        function hideMenu() {
+            navlinks.style.right = "-200px"
+        }
+    </script>
+</body>
+
+</html>

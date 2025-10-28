@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        ul {
+            display: inline-grid;
+            grid-template-columns: auto auto;
+
+        }
+
+        ul li {
+            list-style: none;
+            margin: 0px 23px;
+            padding: 20px 0px;
+        }
+
+        header {
+            background-color: aqua;
+            color: red;
+        }
+
+        body {
+            background-color: green;
+        }
+
+        .container {
+            background-color: navy;
+        }
+
+        @media screen and (max-width:800px) {
+            body {
+                background-color: rgb(237, 10, 10);
+            }
+
+            .container {
+                background-color: chartreuse;
+            }
+        }
+
+        @media screen and (max-width:400px) {
+            body {
+                background-color: rgb(210, 237, 10);
+            }
+
+            .container {
+                background-color: crimson;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>Home</li>
+                <li>About</li>
+                <li>Contact</li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dignissimos quidem architecto, commodi ex natus ab
+        illum aut adipisci nostrum magni aperiam. Possimus doloribus corrupti expedita alias? Obcaecati iste laboriosam
+        iure dolores ipsam quidem. Esse!
+    </div>
+</body>
+
+</html>

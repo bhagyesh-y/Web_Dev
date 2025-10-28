@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ball Animation Using CSS animation</title>
+    <style>
+        main {
+            height: 50vh;
+            width: 100%;
+            background-color: blanchedalmond;
+            position: relative;
+        }
+
+        .ball {
+            height: 70px;
+            width: 70px;
+            background-color: rgba(0, 255, 255, 0.507);
+            position: absolute;
+            border-radius: 50%;
+            bottom: 0px;
+            animation: ballx 5s linear infinite, bally 1s ease-out infinite alternate;
+        }
+
+        @keyframes ballx {
+            0% {
+                left: 0;
+            }
+
+            100% {
+                left: 100%;
+                background-color: navy;
+
+            }
+        }
+
+        @keyframes bally {
+            0% {
+                bottom: 0%;
+            }
+
+            100% {
+                bottom: 60%;
+                background-color: pink;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <div class="ball">
+        </div>
+    </main>
+</body>
+
+</html>

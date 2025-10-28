@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multicolor Website Using Css Variables</title>
+    <style>
+        :root{
+            --primary-color:#2874f0;
+            --secondary-color:rgb(244, 63, 184);
+            --color:white;
+        }
+        :root{
+            --primary-color:#f05d28;
+            --secondary-color:rgb(153, 244, 63);
+        }
+        body{
+            background-color: var(--primary-color);
+        }
+
+        nav {
+            background-color: var(--secondary-color);
+            width: 500px;
+        }
+
+        ul {
+            display: flex;
+        }
+
+        ul li {
+            list-style-type: none;
+            margin: 15px;
+        }
+        ul li a{
+            text-decoration: none;
+            color: var(--color);
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="\"> Home </a> </li>
+                <li><a href="\"> About </a> </li>
+                <li><a href="\"> Contact </a> </li>
+                <li><a href="\"> Help </a> </li>
+            </ul>
+        </nav>
+    </header>
+</body>
+
+</html>

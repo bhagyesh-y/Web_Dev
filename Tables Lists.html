@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="description" content="this page is about lists and tables">
+    <title>Tables and Lists</title>
+    <style>
+        td {
+            border: 3px solid rgb(233, 34, 34);
+        }
+
+        .bg,
+        .bgy {
+            display: flex;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- lists -->
+    <h2>Unordered list</h2>
+    <li class="bg">
+        <ul type="square">
+            <li>Mango</li>
+            <li>Apple</li>
+            <li>Litchi</li>
+            <li>Grapes </li>
+        </ul>
+        <ul type="circle">
+            <li>mango</li>
+            <li>Apple</li>
+            <li>Litchi</li>
+            <li>Grapes</li>
+        </ul>
+        <ul type="disc">
+            <li>mango</li>
+            <li>Apple</li>
+            <li>Litchi</li>
+            <li>Grapes</li>
+        </ul>
+    </li>
+    </ul>
+    <h2>Ordered list </h2>
+    <li class="bgy">
+        <ol type="1">
+            <li>Bhagyesh</li>
+            <li>Tohid</li>
+            <li>Sanket</li>
+            <li>Sammed</li>
+        </ol>
+        <ol type="I">
+            <li>Bhagyesh</li>
+            <li>Tohid</li>
+            <li>Sanket</li>
+            <li>Sammed</li>
+        </ol>
+        <ol type="i">
+            <li>Bhagyesh</li>
+            <li>Tohid</li>
+            <li>Sanket</li>
+            <li>Sammed</li>
+        </ol>
+        <ol type="A">
+            <li>Bhagyesh</li>
+            <li>Tohid</li>
+            <li>Sanket</li>
+            <li>Sammed</li>
+        </ol>
+        <ol type="a">
+            <li>Bhagyesh</li>
+            <li>Tohid </li>
+            <li>Sanket</li>
+            <li>Sammed</li>
+        </ol>
+    </li>
+    <h2>Defination list</h2>
+    <p> Subjects of BSc:</p>
+    <dl>
+        <dt>Computer Science :-</dt>
+        <dd>A large field for job and carrier. Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima, ut
+            natus? Illo, harum delectus quod deserunt aliquid autem eveniet tenetur debitis, inventore, dicta facilis
+            nulla voluptatibus corrupti doloremque nihil placeat?</dd>
+
+        <dt>Zoology:-</dt>
+        <dd>Large field for jobs and research also. Lorem ipsum, dolor sit amet consectetur adipisicing elit. Neque
+            illum atque quidem asperiores delectus natus expedita ea sequi recusandae eos. Excepturi voluptatum aliquam
+            temporibus id est? Praesentium incidunt placeat dolor.</dd>
+
+        <dt>Maths:-</dt>
+        <dd> A large field for research , job and to learn. Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+            Corporis itaque velit nam quibusdam amet atque quis aliquid, ab, error tempora, dolore porro quam illo rem.
+            Amet deserunt fugiat beatae consequatur.</dd>
+    </dl>
+    <hr>
+
+
+    <!-- tables -->
+    <caption>Employee Table</caption>
+    <table>
+        <thead>
+            <!-- here <tr></tr> tag justifies that it is part of row and inside that we give headings of a row under the <th>tag</th> -->
+            <tr>
+                <!-- <th></th> th tag means heading of that particular column -->
+                <th>Name</th>
+                <th>Employee ID</th>
+                <th>Employee Role</th>
+                <th>Employee Time</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <!-- <tr></tr>  this tag means table row-->
+                <td>Bhagyesh</td>
+                <td rowspan="2">143</td>
+                <td>Developer</td>
+                <td> 10 am</td>
+            </tr>
+            <tr>
+                <td>Tohid</td>
+                <td rowspan="2">Tester </td>
+                <td rowspan="2">12am</td>
+            </tr>
+            <tr>
+                <td>Guddi</td>
+                <td>125</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            footer
+        </tfoot>
+    </table>
+    <hr>
+    <caption> Students Table </caption>
+    <table>
+        <thead>
+            <tr>
+                <th>Students name</th>
+                <th> Roll No</th>
+                <th> Marks</th>
+                <th>Contact No</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Sanket</td>
+                <td> 1</td>
+                <td>95</td>
+                <td>9586</td>
+            </tr>
+            <tr>
+                <td>Sammed</td>
+                <td> 2</td>
+                <td>99</td>
+                <td>6235</td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+
+</html>

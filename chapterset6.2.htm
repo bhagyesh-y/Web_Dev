@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+        ol {
+            padding: 35px;
+        }
+        li {
+            list-style: none outside url(index.jpg);
+            display: inline;
+            padding: 0 50px;
+        }
+        header {
+            background-color: rgb(10, 210, 67);
+            color: azure;
+        }
+        nav{
+            border: 2px solid black;
+        }
+        .bhagyesh {
+            background-color: blue;
+            height: 70vh;
+            width: 40vw;
+            float: left;
+            margin: 50px;
+        }
+        .priyanka {
+            background-color: goldenrod;
+            height: 70vh;
+            width: 40vw;
+            float: right;
+            margin: 50px;
+        }
+        .container {
+            display: flex;
+            justify-content: center;
+        }
+        .bhagyesh ,.priyanka{
+            display: flex;
+            align-items: center;
+            /* justify-content: center; */
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <nav>
+                <ol>
+                    <li>Home </li>
+                    <li> About</li>
+                    <li> Services</li>
+                    <li>Contact</li>
+                    <li> Others</li>
+                </ol>
+            </nav>
+        </header>
+    </div>
+    <div class="bhagyesh">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Eaque quam 
+        distinctio asperiores odio, est, vero assumenda deleniti deserunt labore amet obcaecati!</div>
+    <div class="priyanka">Lorem ipsum dolor sit amet consectetur adipisicing elit. Magni quo totam voluptate quis,
+        numquam, odio repellendus autem dignissimos vel tempora magnam aperiam sed.</div>
+</body>
+
+</html>

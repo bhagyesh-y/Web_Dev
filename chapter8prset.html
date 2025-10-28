@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=header, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Progress {
+            background-color: rgb(201, 8, 8);
+            height: 5px;
+            animation: Virat 3s ease-in infinite;
+            /* transition: width 3s ease 3s; */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            height: 125px;
+            background-color: black;
+        }
+
+        main {
+            height: 823px;
+            background-color: rgb(144, 235, 26);
+            display: flex;
+            justify-content: center;
+        }
+
+        .Progress:hover {
+            width: 10vw;
+        }
+
+        @keyframes Virat {
+            0% {
+                width: 0;
+            }
+            50% {
+                width: 90vw;
+            }
+            100% {
+                width: 100vw;
+            }
+        }
+
+        @keyframes Siraj {
+            0% {
+                transform: rotate(0deg);
+            }
+
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes Sanku {
+            0% {
+                transform: translate(0vw);
+            }
+
+            100% {
+                transform: translate(92vw);
+            }
+        }
+
+        @keyframes Sam {
+            0% {
+                transform: translate(-8vw);
+            }
+
+            100% {
+                transform: translate(85vw);
+            }
+        }
+
+        img {
+            display: block;
+            margin: auto;
+        }
+
+        img{ 
+            animation: Siraj 1s ease-in infinite normal;
+        } 
+        .slider {
+            background-color: rgb(229, 226, 224);
+            height: 400px;
+            overflow: hidden;
+            margin: auto;
+            display: flex;
+            justify-content: center;
+        }
+
+        .img1 {
+            transform: translate(-8vw);
+            animation: Sanku 1s forwards;
+        }
+
+        .img2 {
+            transform: translate(0vw);
+            animation: Sam 1s forwards;
+        }
+
+        .img3 {
+            transform: translate(8vw);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="Progress">
+        <h1>
+            bhagyesh
+        </h1>
+    </div>
+    <header></header>
+    <main>
+        <img src="dragon.png" height="300x" width="300px" alt="">
+        <div class="slider">
+            <img class="img1" src="/flipkart.html/Virat.jpg" alt="">
+            <img class="img2" src="/flipkart.html/Virat2.jpg" height="400px" width="300px" alt="">
+            <img class="img3" src="/flipkart.html/Virat3.jpg" height="400px" width="300px" alt="">
+        </div>
+    </main>
+</body>
+<script>
+</script>
+
+</html>

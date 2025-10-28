@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout </title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+        }
+
+        nav {
+            width: 90vw;
+            height: 10vh;
+            background-color: rgb(173, 228, 118);
+            position: sticky;
+            top: 0;
+        }
+
+        ul {
+            display: flex;
+        }
+
+        ul li {
+            margin: 25px;
+            list-style-type: none;
+        }
+
+        main {
+            /* height: 800px;
+            width: 90vw;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: rgb(91, 196, 205);
+            margin: 40px 40px 0 60px; */
+            background-color: green;
+            margin: 12px 34px;
+            padding: 55px 23px;
+            text-align: center;
+        }
+
+        .left {
+            /* height: 500px;
+            width: 500px;
+            background-color: navy;
+            margin: 100px; */
+            background-color: palevioletred;
+            height: 70vh;
+            width: 45%;
+            display: inline-block;
+            margin: 0 12px;
+        }
+
+        .right {
+            /* height: 500px;
+            width: 500px;
+            background-color: rgb(238, 245, 59);
+            margin: 100px; */
+            background-color: palevioletred;
+            height: 70vh;
+            width: 45%;
+            display: inline-block;
+            margin: 0 12px;
+        }
+
+        section {
+            /* height: 200px;
+            width: 900px;
+            background-color: navy;
+            color: wheat;
+            position: relative;
+            left: 300px;
+            top: 20px;
+            font-size: 80px;
+            text-align: center;
+            border-radius: 40px; */
+            padding: 34px;
+            border: 2px solid red;
+            margin: 50px 34vw;
+            font-size: 2em;
+            border-radius: 30px;
+        }
+
+        .orange {
+            height: 32px;
+            width: 32px;
+            background: orange;
+            position: fixed;
+            bottom: 12px;
+            right: 23px;
+            border-radius: 60px;
+        }
+
+        footer {
+            width: 800px;
+            height: 200px;
+            background-color: rgb(226, 20, 171);
+            margin: 50px 34vw;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="layout">
+        <header>
+            <nav>
+                <ul>
+                    <li>Home</li>
+                    <li>Contact</li>
+                    <li>About Us</li>
+                    <li>Settings</li>
+                    <li>Help</li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <span class="left">
+                <h1>
+                    Left
+                </h1>
+            </span>
+            <span class="right">
+                <h1>
+                    Right
+                </h1>
+            </span>
+
+        </main>
+        <div class="orange">
+
+        </div>
+        <section>
+            <p>
+                Welcome to this Sigma Web Development Course
+                
+            </p>
+        </section>
+        <footer></footer>
+    </div>
+
+</body>
+
+</html>

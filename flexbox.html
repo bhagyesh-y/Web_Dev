@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Flexbox">
+    <title>Flexbox</title>
+    <style>
+        .container {
+            display: flex;
+            justify-content: space-between;
+            width: 500px;
+            height: 200px;
+            border: 2px solid navy;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .Bhagyesh {
+            height: 100px;
+            width: 100px;
+            background-color: black;
+            margin: 50x;
+            text-align: center;
+        }
+
+        #red {
+            background-color: red;
+        }
+
+        #green {
+            background-color: green;
+        }
+
+        #blue {
+            background-color: blue;
+        }
+
+        #yellow {
+            background-color: yellow;
+        }
+
+        @media screen and (max-width:600px) {
+            .container {
+                flex-direction: column;
+                height:300px ;
+            }
+            .Bhagyesh {
+                height: 50px;
+                width: 30x;
+            }
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="Bhagyesh" id="red"></div>
+        <div class="Bhagyesh" id="green"></div>
+        <div class="Bhagyesh" id="blue"></div>
+        <div class="Bhagyesh" id="yellow"></div>
+    </div>
+</body>
+
+</html>

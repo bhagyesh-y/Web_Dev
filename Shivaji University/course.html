@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.css">
+    <script src="https://kit.fontawesome.com/c99f0136d1.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <section class="subheader">
+        <nav>
+            <a href="index.html"> <img src="uni_logo.png" alt=""></a>
+            <div class="nav-links" id="navlinks">
+                <i class="fa-solid fa-circle-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSES</a></li>
+                    <li><a href="Blogs.html">BLOGS</a></li>
+                    <li><a href="Contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+                <i class="fa-solid fa-bars fa-2xl" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Courses</h1>
+        
+    </section>
+    <!-- courses -->
+
+
+    <section class="course">
+        <h1>Courses We Offer</h1>
+        <p>Lorem ipsum dolor sit amet consectetur.</p>
+
+        <div class="row">
+            <div class="column">
+                <h2>Intermediate</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt aliquid velit vitae quaerat at atque praesentium cumque, qui sint itaque?</p>
+            </div>
+            <div class="column">
+                <h2>Degree</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt aliquid velit vitae quaerat at atque praesentium cumque, qui sint itaque?</p>
+            </div>
+            <div class="column">
+                <h2>Post Graduation</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt aliquid velit vitae quaerat at atque praesentium cumque, qui sint itaque?</p>
+            </div>
+        </div>
+
+    </section>
+
+    
+    <!-- facilitiess -->
+    <section class="facilities">
+        <h1>Our Facilities</h1>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ipsam, autem.</p>
+        <div class="row">
+            <div class="facilities-col">
+                <img src="download.jpg" alt="">
+                <h2>World Class Library</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis.</p>
+            </div>
+            <div class="facilities-col">
+                <img src="playground.jpeg" alt="">
+                <h2>Largest Playground</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis.</p>
+            </div><div class="facilities-col">
+                <img src="cafe.jpg" alt="">
+                <h2>Cafetaria</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis.</p>
+            </div>
+        </div>
+    </section>
+       
+
+    <!-- footer  -->
+    <section class="footer">
+        <h4>About Us</h4>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. <br> Neque sequi ipsa reprehenderit ex ipsam accusamus voluptatem non obcaecati quis aspernatur!</p>
+
+        <div class="logos">
+            
+        </div>
+    </section>
+
+  <!-- javascript  starts -->
+    <script>
+
+        var navlinks = document.getElementById("navlinks");
+        function showMenu(){
+            navlinks.style.right = "0"
+        }
+        function hideMenu(){
+            navlinks.style.right = "-200px"
+        }
+    </script>
+</body>
+</html>
